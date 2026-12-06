@@ -11,3 +11,7 @@ A browser-based tool for teaching acoustic registration in voice pedagogy, made 
 fR1 is measured with closed-phase covariance analysis, the same method as the Inverse Filter Lab's Auto estimate. It is reliable up to about B4 on a steady note. Above about C5 the harmonics are too far apart to find fR1, and the page says so.
 
 Open `index.html` in Chrome or Safari, or visit the live page through GitHub Pages, and allow the microphone when asked.
+
+## License
+
+© 2026 Chadley Ballantyne. Free and open source under the [GNU General Public License v3](LICENSE). You may use, share, and adapt this lab. Any version you share must keep the visible credit (© 2026 Chadley Ballantyne · ChadleyBallantyne.com, with a link to the original) and stay under the same license. See [NOTICE.md](NOTICE.md) for the full terms. Built with Claude.

@@ -1,4 +1,10 @@
 <!DOCTYPE html>
+<!--
+  Acoustic Registration Lab
+  Copyright (C) 2026 Chadley Ballantyne (ChadleyBallantyne.com)
+  Licensed under the GNU General Public License v3, with an additional term
+  under section 7(b) requiring the visible author credit. See LICENSE and NOTICE.md.
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -177,6 +183,12 @@ details.panel[open] > summary { margin-bottom: 12px; }
 #status { min-height: 2.8em; }
 #mic-dev { width: 100%; font: inherit; font-size: 14px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel, #fff); color: inherit; margin: 4px 0 2px; }
 #mic-hint:empty { display: none; }
+
+/* author credit and terms */
+.byline { margin: 2px 0 0; font-size: 13px; color: var(--muted); }
+.byline a, .sitefoot a { color: inherit; }
+.sitefoot { max-width: 1320px; margin: 8px auto 0; padding: 14px 16px 28px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+.sitefoot p { margin: 0 0 4px; }
 </style>
 </head>
 <body>
@@ -184,6 +196,7 @@ details.panel[open] > summary { margin-bottom: 12px; }
   <header>
     <h1>Acoustic Registration Lab</h1>
     <p class="sub">Sing a steady vowel. See where your first resonance (fR1) sits against the note you're singing and the octave above it.</p>
+    <p class="byline">by Chadley Ballantyne · <a href="https://chadleyballantyne.com">ChadleyBallantyne.com</a></p>
   </header>
 
   <section class="panel" aria-label="What's happening now">
@@ -1365,5 +1378,11 @@ window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () 
 if (document.fonts && document.fonts.load) document.fonts.load("40px 'Noto Music'", "\u{1D11E}").then(() => { needsDraw = true; }, () => {});
 requestAnimationFrame(loop);
 </script>
+
+<footer class="sitefoot">
+  <p>© 2026 Chadley Ballantyne · <a href="https://chadleyballantyne.com">ChadleyBallantyne.com</a></p>
+  <p>Free and open source under the <a href="https://github.com/cbtyne-vox/acoustic-registration/blob/main/LICENSE">GNU GPL v3</a>. You may share and adapt it, but any version you share must keep this credit and stay under the same license (<a href="https://github.com/cbtyne-vox/acoustic-registration/blob/main/NOTICE.md">notice</a>). Built with Claude.</p>
+  <p>To cite: Ballantyne, C. (2026). <i>Acoustic Registration Lab</i> [Web application]. https://cbtyne-vox.github.io/acoustic-registration/</p>
+</footer>
 </body>
 </html>
